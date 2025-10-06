@@ -6,10 +6,10 @@ import { Menu, X, Zap } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 const navItems = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/innovation", label: "Innovation" },
-  { href: "/contact", label: "Contact" },
+  { href: "/", label: "Начало" },
+  { href: "/about", label: "Информация" },
+  { href: "/innovation", label: "Иновации" },
+  { href: "/contact", label: "Контакти" },
 ]
 
 export function Navigation() {
@@ -26,7 +26,7 @@ export function Navigation() {
               <div className="absolute inset-0 blur-md bg-secondary/50 group-hover:bg-secondary/70 transition-all" />
             </div>
             <span className="text-white font-bold text-lg font-[family-name:var(--font-space-grotesk)]">
-              John Atanasoff Day
+              Ден на Джон Атанасов
             </span>
           </Link>
 
