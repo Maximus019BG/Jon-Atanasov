@@ -23,7 +23,7 @@ const questions: Question[] = [
   {
     question: "What was John Atanasoff's country of birth?",
     options: ["United States", "Bulgaria", "Greece", "Russia"],
-    correctAnswer: 1,
+    correctAnswer: 0,
     explanation: "John Vincent Atanasoff was born in Hamilton, New York, but his father was a Bulgarian immigrant.",
   },
   {
