@@ -119,7 +119,7 @@ export function AtanasoffQuiz() {
         <CardHeader className="text-center">
           <Trophy className="mx-auto mb-4 h-16 w-16 text-primary" />
           <CardTitle className="text-3xl">Quiz Complete!</CardTitle>
-          <CardDescription>Here's how you did</CardDescription>
+          <CardDescription>Here&apos;s how you did</CardDescription>
         </CardHeader>
         <CardContent className="space-y-6 text-center">
           <div className="rounded-lg border-2 border-primary bg-primary/10 p-8">

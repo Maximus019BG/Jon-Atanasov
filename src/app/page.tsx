@@ -14,17 +14,17 @@ export default function HomePage() {
           <div className="max-w-4xl">
             <div className="inline-flex items-center gap-2 glass px-4 py-2 rounded-full mb-6">
               <Sparkles className="h-4 w-4 text-accent" />
-              <span className="text-sm text-white/90">Celebrating Innovation Since 1903</span>
+              <span className="text-sm text-white/90">Празнуваме иновациите от 1940 г.</span>
             </div>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight font-[family-name:var(--font-space-grotesk)]">
-              The Spark of a{" "}
+              Искрата на{" "}
               <span className="bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent">
-                New Beginning
+                Ново Начало
               </span>
             </h1>
             <p className="text-xl md:text-2xl text-white/80 mb-8 leading-relaxed max-w-3xl">
-              John Atanasoff — the Bulgarian-born physicist who laid the foundations of electronic computation. From the
-              ABC Computer to modern AI — see how one idea changed everything.
+              Джон Атанасов — физикът, роден в България, който полага основите на електронното изчисление. От
+              ABC компютъра до съвременния ИИ — вижте как една идея промени всичко.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
@@ -33,7 +33,7 @@ export default function HomePage() {
                 className="bg-primary hover:bg-primary/90 text-white glow-primary transition-all hover:scale-105"
               >
                 <Link href="/about">
-                  Explore the Timeline
+                  Разгледайте хронологията
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
@@ -43,7 +43,7 @@ export default function HomePage() {
                 variant="outline"
                 className="glass border-white/20 text-white hover:bg-white/10 hover:border-white/40 bg-transparent"
               >
-                <Link href="/innovation">Future of Technology</Link>
+                <Link href="/innovation">Бъдещето на технологиите</Link>
               </Button>
             </div>
           </div>
@@ -58,24 +58,29 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-[400px] rounded-2xl overflow-hidden glass">
-              <Image src="/portrait-of-john-atanasoff-in-1940s-laboratory-wit.jpg" alt="John Atanasoff" fill className="object-cover" />
+              <Image
+                src="/portrait-of-john-atanasoff-in-1940s-laboratory-wit.jpg"
+                alt="John Atanasoff"
+                fill
+                className="object-cover"
+              />
             </div>
             <div>
               <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 font-[family-name:var(--font-space-grotesk)]">
-                Who is John Atanasoff?
+                Кой е Джон Атанасов?
               </h2>
               <p className="text-lg text-white/80 leading-relaxed mb-6">
-                An American physicist and mathematician of Bulgarian descent, John Vincent Atanasoff is credited with
-                inventing the concepts behind the first electronic digital computer — the Atanasoff–Berry Computer
-                (ABC), introducing binary logic and electronic computation.
+                Американски физик и математик с български произход, Джон Винсент Атанасов е признат за
+                създателя на концепциите зад първия електронен цифров компютър — Atanasoff–Berry Computer
+                (ABC), въвеждайки бинарната логика и електронното изчисление.
               </p>
               <p className="text-lg text-white/80 leading-relaxed mb-8">
-                Born on October 4, 1903, in Hamilton, New York, Atanasoff's groundbreaking work in the late 1930s and
-                early 1940s laid the foundation for the digital revolution that would transform the world.
+                Роден на 4 октомври 1903 г. в Хамилтън, Ню Йорк, революционната работа на Атанасов в края на 30-те и началото на 40-те години
+                полага основите на дигиталната революция, която ще промени света.
               </p>
               <Button asChild className="bg-secondary hover:bg-secondary/90 text-deep glow-secondary">
                 <Link href="/about">
-                  Learn More
+                  Научете повече
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
@@ -88,25 +93,25 @@ export default function HomePage() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-graphite/50">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold text-white text-center mb-16 font-[family-name:var(--font-space-grotesk)]">
-            Key Milestones
+            Основни събития
           </h2>
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
                 year: "1903",
-                title: "Birth",
-                description: "John Vincent Atanasoff born in Hamilton, New York to Bulgarian immigrant parents.",
+                title: "Раждане",
+                description: "Джон Винсент Атанасов е роден в Хамилтън, Ню Йорк, от български имигрантски родители.",
               },
               {
                 year: "1939",
-                title: "ABC Computer",
+                title: "ABC компютър",
                 description:
-                  "Begins construction of the Atanasoff-Berry Computer, the first electronic digital computer.",
+                  "Започва изграждането на Atanasoff-Berry Computer, първия електронен цифров компютър.",
               },
               {
                 year: "1973",
-                title: "Recognition",
-                description: "Federal court rules Atanasoff as the inventor of the first electronic digital computer.",
+                title: "Признание",
+                description: "Федерален съд признава Атанасов за изобретател на първия електронен цифров компютър.",
               },
             ].map((milestone, index) => (
               <Card key={index} className="glass glass-hover p-8 border-white/15">
@@ -134,32 +139,32 @@ export default function HomePage() {
       <section className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold text-white text-center mb-6 font-[family-name:var(--font-space-grotesk)]">
-            Impact Today
+            Влияние днес
           </h2>
           <p className="text-xl text-white/70 text-center mb-16 max-w-3xl mx-auto">
-            Atanasoff's pioneering work continues to shape our world across multiple domains
+            Пионерската работа на Атанасов продължава да оформя света ни в различни области
           </p>
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
                 icon: Cpu,
-                title: "Science",
+                title: "Наука",
                 description:
-                  "High-performance computing enables complex modeling, simulations, and breakthrough research across all scientific disciplines.",
+                  "Високопроизводителните изчисления позволяват сложни модели, симулации и пробивни изследвания във всички научни дисциплини.",
                 color: "primary",
               },
               {
                 icon: GraduationCap,
-                title: "Education",
+                title: "Образование",
                 description:
-                  "Digital technology democratizes learning, providing STEM education and universal access to knowledge worldwide.",
+                  "Дигиталните технологии демократизират обучението, предоставяйки STEM образование и универсален достъп до знание по целия свят.",
                 color: "secondary",
               },
               {
                 icon: Building2,
-                title: "Industry",
+                title: "Индустрия",
                 description:
-                  "Automation, artificial intelligence, and data-driven innovation transform how we work, create, and solve problems.",
+                  "Автоматизацията, изкуственият интелект и иновациите, базирани на данни, трансформират начина, по който работим, създаваме и решаваме проблеми.",
                 color: "accent",
               },
             ].map((impact, index) => (
@@ -186,15 +191,14 @@ export default function HomePage() {
             <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-secondary/20 to-accent/20" />
             <div className="relative z-10">
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 font-[family-name:var(--font-space-grotesk)]">
-                Explore the Future of Technology
+                Открийте бъдещето на технологиите
               </h2>
               <p className="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
-                Discover how Atanasoff's innovations paved the way for artificial intelligence, quantum computing, and
-                the technologies of tomorrow.
+                Разберете как иновациите на Атанасов проправиха пътя за изкуствения интелект, квантовите изчисления и технологиите на утрешния ден.
               </p>
               <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-deep glow-accent">
                 <Link href="/innovation">
-                  Discover More
+                  Научете повече
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
